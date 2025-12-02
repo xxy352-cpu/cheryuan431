@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "cv/index.html",
+    "href": "cv/index.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "Download current CV"
+  },
+  {
+    "objectID": "photography/index.html",
+    "href": "photography/index.html",
+    "title": "Photography",
+    "section": "",
+    "text": "Beyond the lab, you’ll usually find me underwater, on a plane, or with my pet in tow."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Bispecific T-cell engagers (BiTEs) are an emerging class of immunotherapies designed to redirect and activate T cells against cancer with high precision. While BiTEs have demonstrated strong clinical success in hematologic malignancies, no approved BiTE therapy exists for triple-negative breast cancer (TNBC), a heterogeneous and aggressive disease with limited treatment options. Developing new antigen-specific BiTEs that can effectively recruit T cells against TNBC represents a critical unmet need and a major opportunity to expand immunotherapy into solid tumors."
+  },
+  {
+    "objectID": "projects/index.html#a-new-path-for-immunotherapy-in-tnbc",
+    "href": "projects/index.html#a-new-path-for-immunotherapy-in-tnbc",
+    "title": "Projects",
+    "section": "",
+    "text": "Bispecific T-cell engagers (BiTEs) are an emerging class of immunotherapies designed to redirect and activate T cells against cancer with high precision. While BiTEs have demonstrated strong clinical success in hematologic malignancies, no approved BiTE therapy exists for triple-negative breast cancer (TNBC), a heterogeneous and aggressive disease with limited treatment options. Developing new antigen-specific BiTEs that can effectively recruit T cells against TNBC represents a critical unmet need and a major opportunity to expand immunotherapy into solid tumors."
+  },
+  {
+    "objectID": "projects/index.html#a-targeted-bite-platform-built-for-solid-tumors",
+    "href": "projects/index.html#a-targeted-bite-platform-built-for-solid-tumors",
+    "title": "Projects",
+    "section": "A Targeted BiTE Platform Built for Solid Tumors",
+    "text": "A Targeted BiTE Platform Built for Solid Tumors\nOur work explores a novel BiTE strategy that leverages a tumor-associated membrane receptor highly enriched in TNBC. Building on prior findings from our group showing the therapeutic relevance of this target, we designed modular BiTE constructs that couple T-cell engagement with selective recognition of TNBC cells. Early in-vitro evaluations show that these agents can activate immune effector cells and suppress tumor cell growth under controlled co-culture conditions, supporting the feasibility of this targeting approach."
+  },
+  {
+    "objectID": "projects/index.html#building-the-next-generation-of-immune-engagers",
+    "href": "projects/index.html#building-the-next-generation-of-immune-engagers",
+    "title": "Projects",
+    "section": "Building the Next Generation of Immune Engagers",
+    "text": "Building the Next Generation of Immune Engagers\nThe next phase of this project focuses on defining the immune activation profile, pharmacologic behavior, and antitumor potential of these BiTE candidates across relevant experimental systems. By integrating functional assays, immune signaling readouts, and in-vivo modeling, we aim to build a rigorous translational framework for assessing how this BiTE platform performs within the complex TNBC microenvironment. These studies will help identify the most promising constructs for future therapeutic development."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "LinkedIn\n  \n  \n    \n     Email\n  \n\n\n\n\nWelcome\nHi, I’m Cher Yuan, a PhD student in Pathology at CWRU, where my toolkit includes T cells, cytokines, and a stubborn optimism that we can outsmart cancer.\nI engineer bispecific T-cell engagers (BiTEs), dissect the TNBC tumor microenvironment, and work toward advancing the next generation of immunotherapy.\nThis site was created for PQHS 431 Lab X.\nOn this site, you’ll find:\n\nA quick overview of who I am and what I’m working on now\n\nHighlights of my education, research, and projects\nA link to download my CV\nWays to connect with me\n\nI’m always happy to connect about research, collaborations, or opportunities.\n\nEmail: xxy352@case.edu\n\nLinkedIn: https://www.linkedin.com/in/cher-yuan-3b6454173"
+  }
+]
